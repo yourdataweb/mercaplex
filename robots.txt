@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mercaplex.vilanovailageltru.info/sitemap.xml
